@@ -4,8 +4,6 @@ A command-line program that converts length, weight and temperature from a menu,
 
 **Built for:** Workora Python Development, Task 1 (Command-Line Unit Converter)
 
-![The tool running in a terminal](screenshot.png)
-
 ## What it does
 
 - 14 conversions in three groups: length, weight and temperature
@@ -30,4 +28,37 @@ A command-line program that converts length, weight and temperature from a menu,
 ## Sample run
 
 ```text
-PASTE THE OUTPUT OF python converter.py --replay data/sample-session.txt HERE
+Unit converter: choose a number, then type the amount.
+  Length                       Weight                       Temperature
+  1  km to miles               7  kg to pounds             11  Celsius to Fahrenheit
+  2  miles to km               8  pounds to kg             12  Fahrenheit to Celsius
+  3  m to feet                 9  g to ounces              13  Celsius to Kelvin
+  4  feet to m                10  ounces to g              14  Kelvin to Celsius
+  5  cm to inches
+  6  inches to cm
+  0  quit
+Choose a conversion (0 to quit): 1
+Amount: 21.1
+21.10 km = 13.11 miles
+Choose a conversion (0 to quit): 11
+Amount: 37
+37.00 Celsius = 98.60 Fahrenheit
+Choose a conversion (0 to quit): 7
+Amount: 65
+65.00 kg = 143.30 pounds
+Choose a conversion (0 to quit): seven
+Please type a number from 1 to 14, or 0 / q / quit / exit to quit.
+Choose a conversion (0 to quit): 15
+Please type a number from 1 to 14, or 0 / q / quit / exit to quit.
+Choose a conversion (0 to quit): 3
+Amount: 1,500
+1500.00 m = 4921.26 feet
+Choose a conversion (0 to quit): 5
+Amount: 12cm
+Please enter a valid number.
+Choose a conversion (0 to quit): 14
+Amount: -5
+-5.00 Kelvin is below absolute zero (-273.15 Celsius).
+Choose a conversion (0 to quit): 0
+Done: 4 conversions. Goodbye.
+```
